@@ -11,6 +11,7 @@ LOCAL_ONLY = [
 ]
 REQUIRED = [
     "README.md",
+    "README_EN.md",
     "AGENTS.md",
     "profile/my-resume.md",
     "01-dossier/person-osint.md",
@@ -24,7 +25,11 @@ REQUIRED = [
     "logs/predictions.md",
     "logs/favors.md",
 ]
-ROUTED_MODULES = REQUIRED[2:]
+ROUTED_MODULES = [
+    path
+    for path in REQUIRED
+    if path not in {"README.md", "README_EN.md", "AGENTS.md"}
+]
 
 errors = []
 for relative in REQUIRED:
@@ -119,7 +124,22 @@ for relative in LOCAL_ONLY:
         errors.append(f"local-only file must not be tracked: {relative}")
 
 require_terms("AGENTS.md", LOCAL_ONLY)
-require_terms("README.md", LOCAL_ONLY + ["仅本机保存"])
+require_terms(
+    "README.md",
+    LOCAL_ONLY + ["仅本机保存", "[English](README_EN.md)"],
+)
+require_terms(
+    "README_EN.md",
+    (
+        "[中文](README.md)",
+        "single entry",
+        "dual output",
+        "my-resume.local.md",
+        "predictions.local.md",
+        "favors.local.md",
+        "local-only",
+    ),
+)
 require_terms("profile/my-resume.md", ("不要直接填写", "my-resume.local.md"))
 require_terms("logs/predictions.md", ("不要直接填写", "predictions.local.md"))
 
