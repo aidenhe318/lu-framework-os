@@ -38,7 +38,7 @@
   ↓
 目标人公开档案与证据分级
   ↓
-筹码对齐 → 接近与话术 → 人情合规
+筹码对齐 → 接近与话术 → 人情合规 → 生肖民俗参考
   ↓
 历史对标 → 三情景预测 → 行业落地映射
   ↓
@@ -62,6 +62,7 @@
 | [03-forecast/history-analogies.md](03-forecast/history-analogies.md) | 支持与冲突历史对标，提取机制和关键差异 |
 | [03-forecast/action-and-policy-forecast.md](03-forecast/action-and-policy-forecast.md) | 基准、乐观、悲观三情景动作与政策推演 |
 | [03-forecast/sector-landing-map.md](03-forecast/sector-landing-map.md) | 行业受益链、承压链、承接载体与资金审批信号 |
+| [05-zodiac/zodiac-matching.md](05-zodiac/zodiac-matching.md) | 生肖匹配：三合、六合、刑冲害破的民俗参考，不参与预测 |
 | [04-correction/error-correction.md](04-correction/error-correction.md) | 传闻排查、执行力检查、类比纠偏和最强反证 |
 | [logs/predictions.md](logs/predictions.md) | 预测校准与互动复盘的空白模板 |
 | [logs/favors.md](logs/favors.md) | 人情、礼品、宴请、审批与申报的空白台账模板 |
@@ -87,6 +88,10 @@
 3. 将本仓库交给支持 `AGENTS.md` 的 Agent，并确保它能检索公开网页。涉及时效性的履历、政策、职务和市场信息，不应只依赖模型记忆。
 4. 直接输入目标人姓名。若存在同名歧义，Agent 只能要求最少的公司、地区或职务信息，不得要求选择分析模式。
 5. 收到回答后，优先检查证据、失效条件和未来 7 天行动，而不是只看结论是否“像”。
+
+## 生肖匹配边界
+
+[生肖匹配模块](05-zodiac/zodiac-matching.md)覆盖三合、六合、六冲、六害、相刑和相破。目标属相必须来自可靠出生信息或明确标注的用户线索，不能根据照片、年龄印象或毕业年份猜测。结果只作为 Micro 中的民俗参考，不进入 Macro，不改变概率、筹码判断或合规结论。
 
 ## 输出边界
 

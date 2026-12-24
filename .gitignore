@@ -7,3 +7,6 @@ __pycache__/
 /profile/my-resume.local.md
 /logs/predictions.local.md
 /logs/favors.local.md
+
+# 私人研究与外部简历工作副本仅本机保存
+/local/

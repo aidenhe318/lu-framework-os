@@ -44,7 +44,7 @@ Local user profile
   ↓
 Identity resolution, public dossier, and evidence grading
   ↓
-Fit and leverage → Outreach and scripts → Gift and favor compliance
+Fit and leverage → Outreach and scripts → Gift and favor compliance → Chinese zodiac folklore reference
   ↓
 Historical analogies → Three scenarios → Sector landing map
   ↓
@@ -68,6 +68,7 @@ Local-only prediction, interaction, and favor records
 | [03-forecast/history-analogies.md](03-forecast/history-analogies.md) | Supporting and conflicting analogies, mechanisms, base-rate limits, and key differences |
 | [03-forecast/action-and-policy-forecast.md](03-forecast/action-and-policy-forecast.md) | Base, upside, and downside scenarios for observable actions and policy instruments |
 | [03-forecast/sector-landing-map.md](03-forecast/sector-landing-map.md) | Beneficiary and pressure chains, implementation carriers, funding, approvals, and disproof |
+| [05-zodiac/zodiac-matching.md](05-zodiac/zodiac-matching.md) | Chinese zodiac matching: folk references for triads, harmonies, clashes, and related relationships |
 | [04-correction/error-correction.md](04-correction/error-correction.md) | Rumor checks, execution-capacity checks, analogy correction, and strongest counterevidence |
 | [logs/predictions.md](logs/predictions.md) | Blank template for prediction calibration and interaction reviews |
 | [logs/favors.md](logs/favors.md) | Blank template for hospitality, gifts, approvals, declarations, refusals, and returns |
@@ -95,6 +96,10 @@ On first use, copy each tracked template to its corresponding `.local.md` file. 
 3. Give the repository to an Agent that honors `AGENTS.md` and can research current public sources. Time-sensitive roles, policies, statements, and market facts should not rely on model memory alone.
 4. Enter a name. The Agent handles the rest without presenting a mode menu.
 5. Review evidence, invalidation conditions, and the seven-day action list before acting on a compelling narrative.
+
+## Chinese Zodiac Boundary
+
+The [zodiac module](05-zodiac/zodiac-matching.md) covers triad groups, six harmonies, six clashes, six harms, and punishment and break relationships. A target's zodiac sign must come from reliable birth information or a clearly labeled user-supplied lead. It is never inferred from photographs, rough age impressions, or graduation dates. The result is a cultural-folklore reference within Micro only and never enters Macro.
 
 ## Evidence and Conduct Boundaries
 

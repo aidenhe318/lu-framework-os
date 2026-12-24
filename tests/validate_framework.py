@@ -21,6 +21,7 @@ REQUIRED = [
     "03-forecast/history-analogies.md",
     "03-forecast/action-and-policy-forecast.md",
     "03-forecast/sector-landing-map.md",
+    "05-zodiac/zodiac-matching.md",
     "04-correction/error-correction.md",
     "logs/predictions.md",
     "logs/favors.md",
@@ -142,6 +143,27 @@ require_terms(
 )
 require_terms("profile/my-resume.md", ("不要直接填写", "my-resume.local.md"))
 require_terms("logs/predictions.md", ("不要直接填写", "predictions.local.md"))
+require_terms(
+    "05-zodiac/zodiac-matching.md",
+    (
+        "三合",
+        "六合",
+        "六冲",
+        "六害",
+        "相刑",
+        "相破",
+        "正月初一",
+        "立春",
+        "民俗参考",
+        "不得进入 Macro",
+        "出生年份",
+    ),
+)
+require_terms("AGENTS.md", ("zodiac-matching.md", "民俗参考"))
+require_terms("README.md", ("05-zodiac/zodiac-matching.md", "生肖匹配"))
+require_terms("README_EN.md", ("05-zodiac/zodiac-matching.md", "Chinese zodiac"))
+if "/local/" not in ignore_rules:
+    errors.append("private research directory is not ignored: /local/")
 
 if errors:
     print("\n".join(errors))
