@@ -53,6 +53,22 @@ if readme_path.is_file():
     if "不需要选择模式" not in readme:
         errors.append("README missing phrase: 不需要选择模式")
 
+def require_terms(relative, terms):
+    path = ROOT / relative
+    if not path.is_file():
+        return
+    text = path.read_text(encoding="utf-8")
+    for term in terms:
+        if term not in text:
+            errors.append(f"content missing: {relative} -> {term}")
+
+
+require_terms("profile/my-resume.md", ("筹码", "边界"))
+require_terms(
+    "01-dossier/person-osint.md",
+    ("身份消歧", "证据等级", "派系", "隐私"),
+)
+
 if errors:
     print("\n".join(errors))
     sys.exit(1)
