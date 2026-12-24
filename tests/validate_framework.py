@@ -74,6 +74,15 @@ require_terms(
     "02-engage/gift-and-favor-ledger.md",
     ("合规", "现金等价物", "无法确认合规"),
 )
+require_terms("03-forecast/history-analogies.md", ("支持类比", "冲突类比", "关键差异"))
+require_terms(
+    "03-forecast/action-and-policy-forecast.md",
+    ("基准", "乐观", "悲观", "100%", "失效条件"),
+)
+require_terms(
+    "03-forecast/sector-landing-map.md",
+    ("受益链", "承接载体", "资金", "审批", "验证信号"),
+)
 
 if errors:
     print("\n".join(errors))
