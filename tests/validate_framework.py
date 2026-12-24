@@ -1,0 +1,59 @@
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+REQUIRED = [
+    "README.md",
+    "AGENTS.md",
+    "profile/my-resume.md",
+    "01-dossier/person-osint.md",
+    "02-engage/fit-and-leverage.md",
+    "02-engage/outreach-and-lobbying.md",
+    "02-engage/gift-and-favor-ledger.md",
+    "03-forecast/history-analogies.md",
+    "03-forecast/action-and-policy-forecast.md",
+    "03-forecast/sector-landing-map.md",
+    "04-correction/error-correction.md",
+    "logs/predictions.md",
+]
+ROUTED_MODULES = REQUIRED[2:]
+
+errors = []
+for relative in REQUIRED:
+    if not (ROOT / relative).is_file():
+        errors.append(f"missing: {relative}")
+
+for source in ROOT.rglob("*.md"):
+    if ".worktrees" in source.parts:
+        continue
+    text = source.read_text(encoding="utf-8")
+    for target in re.findall(r"(?<!!)\[[^]]+\]\(([^)]+)\)", text):
+        clean = target.split("#", 1)[0].split("?", 1)[0]
+        if not clean or "://" in clean or clean.startswith("mailto:"):
+            continue
+        if not (source.parent / clean).resolve().exists():
+            errors.append(
+                f"broken link: {source.relative_to(ROOT)} -> {target}"
+            )
+
+agents_path = ROOT / "AGENTS.md"
+if agents_path.is_file():
+    agents = agents_path.read_text(encoding="utf-8")
+    for module in ROUTED_MODULES:
+        if module not in agents:
+            errors.append(f"router missing module: {module}")
+    for phrase in ("一次回答", "方向一", "方向二"):
+        if phrase not in agents:
+            errors.append(f"router missing phrase: {phrase}")
+
+readme_path = ROOT / "README.md"
+if readme_path.is_file():
+    readme = readme_path.read_text(encoding="utf-8")
+    if "不需要选择模式" not in readme:
+        errors.append("README missing phrase: 不需要选择模式")
+
+if errors:
+    print("\n".join(errors))
+    sys.exit(1)
+print(f"OK: {len(REQUIRED)} required files; local Markdown links valid")
