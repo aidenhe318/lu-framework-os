@@ -83,6 +83,14 @@ require_terms(
     "03-forecast/sector-landing-map.md",
     ("受益链", "承接载体", "资金", "审批", "验证信号"),
 )
+require_terms(
+    "04-correction/error-correction.md",
+    ("事实", "传闻", "草台班子", "刻舟求剑", "最强反证", "回写"),
+)
+require_terms(
+    "logs/predictions.md",
+    ("预测编号", "概率", "时间窗", "复盘", "互动"),
+)
 
 if errors:
     print("\n".join(errors))
