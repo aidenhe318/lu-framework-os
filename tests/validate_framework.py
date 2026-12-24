@@ -68,6 +68,12 @@ require_terms(
     "01-dossier/person-osint.md",
     ("身份消歧", "证据等级", "派系", "隐私"),
 )
+require_terms("02-engage/fit-and-leverage.md", ("痛点", "不适配", "退出"))
+require_terms("02-engage/outreach-and-lobbying.md", ("话术", "合规"))
+require_terms(
+    "02-engage/gift-and-favor-ledger.md",
+    ("合规", "现金等价物", "无法确认合规"),
+)
 
 if errors:
     print("\n".join(errors))
