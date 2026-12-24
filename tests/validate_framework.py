@@ -1,8 +1,14 @@
 from pathlib import Path
 import re
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+LOCAL_ONLY = [
+    "profile/my-resume.local.md",
+    "logs/predictions.local.md",
+    "logs/favors.local.md",
+]
 REQUIRED = [
     "README.md",
     "AGENTS.md",
@@ -16,6 +22,7 @@ REQUIRED = [
     "03-forecast/sector-landing-map.md",
     "04-correction/error-correction.md",
     "logs/predictions.md",
+    "logs/favors.md",
 ]
 ROUTED_MODULES = REQUIRED[2:]
 
@@ -91,6 +98,30 @@ require_terms(
     "logs/predictions.md",
     ("预测编号", "概率", "时间窗", "复盘", "互动"),
 )
+
+ignore_path = ROOT / ".gitignore"
+ignore_rules = (
+    ignore_path.read_text(encoding="utf-8").splitlines()
+    if ignore_path.is_file()
+    else []
+)
+for relative in LOCAL_ONLY:
+    if f"/{relative}" not in ignore_rules:
+        errors.append(f"local-only file is not ignored: {relative}")
+    tracked = subprocess.run(
+        ["git", "ls-files", "--error-unmatch", "--", relative],
+        cwd=ROOT,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+        check=False,
+    )
+    if tracked.returncode == 0:
+        errors.append(f"local-only file must not be tracked: {relative}")
+
+require_terms("AGENTS.md", LOCAL_ONLY)
+require_terms("README.md", LOCAL_ONLY + ["仅本机保存"])
+require_terms("profile/my-resume.md", ("不要直接填写", "my-resume.local.md"))
+require_terms("logs/predictions.md", ("不要直接填写", "predictions.local.md"))
 
 if errors:
     print("\n".join(errors))

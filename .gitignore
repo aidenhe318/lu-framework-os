@@ -2,3 +2,8 @@
 worktrees/
 __pycache__/
 *.pyc
+
+# 真实个人资料与往来记录仅本机保存，禁止入库
+/profile/my-resume.local.md
+/logs/predictions.local.md
+/logs/favors.local.md
