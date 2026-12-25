@@ -14,7 +14,7 @@
 
 每次有效回答固定包含：
 
-- **方向一：结交与打交道（Micro）**——我能提供什么价值、通过什么路径接近、第一句话怎么说、合作从哪里切入、人情往来如何守住分寸。
+- **方向一：结交与打交道（Micro）**——严格按“1 位置与账本 → 2 统一战线 → 3 分层打法与预期管理 → 4 留冗余、控暴露、守边界”四步展开。
 - **方向二：动作、政策与行业预测（Macro）**——历史对标说明什么、三种情景如何演化、哪些行业更可能承接、用什么信号验证或推翻判断。
 
 完整执行规则见 [AGENTS.md](AGENTS.md)。Agent 应依次执行所有模块，不得因为资料少而省略其中一个方向。
@@ -24,7 +24,7 @@
 1. **先确认人，再讨论人。** 同名、职务变动和二手转述都必须先过身份核验。
 2. **一份档案，两个用途。** Micro 与 Macro 共用同一套事实和证据，不允许各讲一套故事。
 3. **事实、传闻、推断、未知分开写。** 不把“可能”包装成“确定”，不把关系标签当成因果证据。
-4. **先找对方要完成什么，再谈自己有什么。** 接近路径从对方职责和真实痛点出发，不从自我展示出发。
+4. **先算位置和账本，再看态度和情绪。** 位置决定 KPI、风险敞口和上升通道；把嘴上客气的情绪价值与关键时刻能签字、掏钱、背书、兜底的真实筹码分开。接近路径从对方账本和痛点出发。
 5. **预测必须可证伪。** 没有概率、时间窗、验证信号和失效条件的预测，不进入正式结论。
 6. **纠错必须改变答案。** 反证成立后，降低置信度、调整行动或撤回结论，不能只加一段风险提示。
 7. **底牌不是广播稿。** 用户简历只在内部做筹码匹配，对外只披露完成当前行动所需的信息。
@@ -34,19 +34,21 @@
 ## 执行链
 
 ```text
-用户底牌
+用户底牌 + 目标人公开履历与项目核验
   ↓
-目标人公开档案与证据分级
+Micro 第 1 步：位置与账本（KPI/风险敞口/上升通道 → 三项对比或位置对比 → 情绪价值 vs 真实筹码）
   ↓
-筹码对齐 → 接近与话术 → 人情合规 → 生肖民俗参考
+Micro 第 2 步：统一战线（核心盟友 / 可争取的中间派 / 结构性对手定级 + 双方关系地图）
   ↓
-历史对标 → 三情景预测 → 行业落地映射
+Micro 第 3 步：分层打法（对上预期管理与选择题汇报 / 平级利益与代价 / 对下规则与激励）与话术
   ↓
-全局纠错与反证回写
+Micro 第 4 步：留冗余、控暴露、守边界（渠道冗余 + 信息分级披露 + 合规/担保边界 + 人情闸门）
   ↓
-一次回答交付 Micro + Macro
+Micro 附：生肖民俗参考（非证据判断，不参与概率）
   ↓
-预测与互动复盘
+Macro（由位置账本推演）：历史对标 → 三情景预测 → 行业落地映射
+  ↓
+全局纠错与最强反证回写 → 一次回答交付 → 本机预测与互动复盘
 ```
 
 ## 目录
@@ -56,14 +58,14 @@
 | [AGENTS.md](AGENTS.md) | 唯一总路由，规定输入、顺序、降级和最终输出 |
 | [profile/my-resume.md](profile/my-resume.md) | 用户底牌空白模板：经历、资源、筹码、案例与披露边界 |
 | [01-dossier/person-osint.md](01-dossier/person-osint.md) | 目标人身份、履历、实绩、关系与用人偏好核验 |
-| [02-engage/fit-and-leverage.md](02-engage/fit-and-leverage.md) | 将对方痛点与用户可验证筹码对齐 |
-| [02-engage/outreach-and-lobbying.md](02-engage/outreach-and-lobbying.md) | 合规接近路径、破冰、约见、汇报和跟进话术 |
-| [02-engage/gift-and-favor-ledger.md](02-engage/gift-and-favor-ledger.md) | 人情、礼品、宴请的合规闸门与真实台账 |
+| [02-engage/fit-and-leverage.md](02-engage/fit-and-leverage.md) | Micro 第 1–2 步：位置与账本（KPI/风险敞口/上升通道、对比与真实筹码）+ 统一战线关系分层 |
+| [02-engage/outreach-and-lobbying.md](02-engage/outreach-and-lobbying.md) | Micro 第 3–4 步：对上/平级/对下分层打法与话术 + 关系冗余、信息分级与合规边界 |
+| [02-engage/gift-and-favor-ledger.md](02-engage/gift-and-favor-ledger.md) | 人情、礼品、宴请的合规闸门（挂在第 4 步边界）与真实台账 |
 | [03-forecast/history-analogies.md](03-forecast/history-analogies.md) | 支持与冲突历史对标，提取机制和关键差异 |
-| [03-forecast/action-and-policy-forecast.md](03-forecast/action-and-policy-forecast.md) | 基准、乐观、悲观三情景动作与政策推演 |
+| [03-forecast/action-and-policy-forecast.md](03-forecast/action-and-policy-forecast.md) | 由位置账本与权限推演的基准、乐观、悲观三情景 |
 | [03-forecast/sector-landing-map.md](03-forecast/sector-landing-map.md) | 行业受益链、承压链、承接载体与资金审批信号 |
+| [04-correction/error-correction.md](04-correction/error-correction.md) | 传闻排查、执行力检查、类比纠偏和最强反证回写 |
 | [05-zodiac/zodiac-matching.md](05-zodiac/zodiac-matching.md) | 生肖匹配：三合、六合、刑冲害破的民俗参考，不参与预测 |
-| [04-correction/error-correction.md](04-correction/error-correction.md) | 传闻排查、执行力检查、类比纠偏和最强反证 |
 | [logs/predictions.md](logs/predictions.md) | 预测校准与互动复盘的空白模板 |
 | [logs/favors.md](logs/favors.md) | 人情、礼品、宴请、审批与申报的空白台账模板 |
 

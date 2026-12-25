@@ -10,7 +10,7 @@ The repository contains operating protocols and blank templates. It does not nee
 
 Every valid run includes both directions:
 
-- **Direction 1 — Engagement (Micro):** role and pain-point hypotheses, fit with the user's verifiable strengths, outreach paths, ready-to-adapt scripts, a small cooperation entry point, and compliance boundaries for gifts, hospitality, and favors.
+- **Direction 1 — Engagement (Micro):** one linear four-step chain — (1) Position and Ledger (position-driven KPIs, risk exposure, upward path; comparison; emotional warmth vs real leverage), (2) United Front (core ally / persuadable middle / structural rival mapping), (3) Layered Playbook (upward expectation management via options, peer win-loss logic, downward rules and incentives with scripts), and (4) Redundancy, Information Tiering, and Boundaries (channel diversification, disclosure tiers, legal/personal-guarantee limits, gift compliance).
 - **Direction 2 — Action, Policy, and Sector Forecasts (Macro):** supporting and conflicting historical analogies, base/upside/downside scenarios, sector transmission maps, observable validation signals, and explicit invalidation conditions.
 
 The two directions share one identity-checked dossier and one evidence hierarchy. They are not independent essays built on different assumptions.
@@ -30,7 +30,7 @@ See [AGENTS.md](AGENTS.md) for the authoritative execution protocol. All modules
 1. **Identify the person before analyzing the person.** Resolve namesakes, role changes, and conflicting dates first.
 2. **One dossier, two decisions.** Micro and Macro use the same verified facts and uncertainty labels.
 3. **Separate facts, attributed claims, inference, and unknowns.** A plausible story is not evidence.
-4. **Start with the other person's job to be done.** Engagement begins with a verifiable need, not self-promotion.
+4. **Position and ledger before attitude.** A person's position drives their KPIs, risk exposure, and upward path. Separate polite words and warmth (emotional value) from what they can actually sign, fund, endorse, or backstop (real leverage).
 5. **Make forecasts falsifiable.** Every important forecast needs probabilities, a time window, observable signals, invalidation conditions, and a review date.
 6. **Require correction to change the answer.** Strong counterevidence must reduce confidence, revise an action, or withdraw a conclusion.
 7. **Minimize disclosure.** The user's profile is used for internal fit analysis; only information necessary for a specific action may be disclosed.
@@ -40,19 +40,21 @@ See [AGENTS.md](AGENTS.md) for the authoritative execution protocol. All modules
 ## Execution Flow
 
 ```text
-Local user profile
+Local user profile + verified public career and project record
   ↓
-Identity resolution, public dossier, and evidence grading
+Micro Step 1 — Position and ledger: KPIs, risk exposure, upward path, comparison, real leverage vs warmth
   ↓
-Fit and leverage → Outreach and scripts → Gift and favor compliance → Chinese zodiac folklore reference
+Micro Step 2 — United front: core ally / persuadable middle / structural rival tiers + relationship map
   ↓
-Historical analogies → Three scenarios → Sector landing map
+Micro Step 3 — Layered playbook: upward expectation management, peer trade-offs, downward rules, scripts
   ↓
-Global correction and counterevidence rewrite
+Micro Step 4 — Redundancy, disclosure tiers, legal and gift boundaries (gift module gates)
   ↓
-One response containing Micro + Macro
+Micro appendix — Chinese zodiac folklore reference (never enters Macro probabilities)
   ↓
-Local-only prediction, interaction, and favor records
+Macro (driven by position ledger): Historical analogies → Three scenarios → Sector landing map
+  ↓
+Global correction and counterevidence rewrite → One response → Local-only review records
 ```
 
 ## Repository Map
@@ -62,14 +64,14 @@ Local-only prediction, interaction, and favor records
 | [AGENTS.md](AGENTS.md) | Single router for input, sequencing, fallback behavior, and final output |
 | [profile/my-resume.md](profile/my-resume.md) | Blank user-profile template: experience, resources, proof, leverage, and disclosure boundaries |
 | [01-dossier/person-osint.md](01-dossier/person-osint.md) | Identity, career, outcomes, public statements, networks, and hiring-preference verification |
-| [02-engage/fit-and-leverage.md](02-engage/fit-and-leverage.md) | Match evidenced needs with the user's verifiable and deliverable strengths |
-| [02-engage/outreach-and-lobbying.md](02-engage/outreach-and-lobbying.md) | Lawful outreach, introductions, meetings, one-page briefs, and follow-up scripts |
-| [02-engage/gift-and-favor-ledger.md](02-engage/gift-and-favor-ledger.md) | Seven compliance gates for gifts, hospitality, favors, and recordkeeping |
+| [02-engage/fit-and-leverage.md](02-engage/fit-and-leverage.md) | Micro steps 1–2: Position and ledger (KPIs, risk exposure, upward path, comparison, real leverage) and United Front tiers |
+| [02-engage/outreach-and-lobbying.md](02-engage/outreach-and-lobbying.md) | Micro steps 3–4: Upward/peer/downward playbooks and scripts, relationship redundancy, information tiers, boundaries |
+| [02-engage/gift-and-favor-ledger.md](02-engage/gift-and-favor-ledger.md) | Seven compliance gates for gifts, hospitality, favors, and recordkeeping (used in step 4) |
 | [03-forecast/history-analogies.md](03-forecast/history-analogies.md) | Supporting and conflicting analogies, mechanisms, base-rate limits, and key differences |
-| [03-forecast/action-and-policy-forecast.md](03-forecast/action-and-policy-forecast.md) | Base, upside, and downside scenarios for observable actions and policy instruments |
+| [03-forecast/action-and-policy-forecast.md](03-forecast/action-and-policy-forecast.md) | Base, upside, and downside scenarios derived from position-ledger constraints |
 | [03-forecast/sector-landing-map.md](03-forecast/sector-landing-map.md) | Beneficiary and pressure chains, implementation carriers, funding, approvals, and disproof |
-| [05-zodiac/zodiac-matching.md](05-zodiac/zodiac-matching.md) | Chinese zodiac matching: folk references for triads, harmonies, clashes, and related relationships |
 | [04-correction/error-correction.md](04-correction/error-correction.md) | Rumor checks, execution-capacity checks, analogy correction, and strongest counterevidence |
+| [05-zodiac/zodiac-matching.md](05-zodiac/zodiac-matching.md) | Chinese zodiac matching: folk references for triads, harmonies, clashes, and related relationships |
 | [logs/predictions.md](logs/predictions.md) | Blank template for prediction calibration and interaction reviews |
 | [logs/favors.md](logs/favors.md) | Blank template for hospitality, gifts, approvals, declarations, refusals, and returns |
 
